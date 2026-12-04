@@ -33,3 +33,8 @@ This repository documents a **real-time multiplayer Texas Holdem league and club
 
 Independently verify build dependencies, concurrency, latency, reconnect behaviour, data consistency, licensing, third-party assets, and regional requirements. README descriptions are not performance or delivery guarantees.
 
+## Contact：
+
+Telegram `@xuzongbin001` 
+
+Email `masterai918@gmail.com` 
