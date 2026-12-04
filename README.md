@@ -51,6 +51,12 @@
 |---|---|---|
 | ![德州扑克私人局时序图](docs/assets/images/private-game-flow.png) | ![德州扑克快速游戏时序图](docs/assets/images/quick-game-flow.png) | ![德州扑克 SNG 时序图](docs/assets/images/sng-flow.png) |
 
+## 联系：
+
+Telegram `@xuzongbin001` 
+
+Email `masterai918@gmail.com` 
+
 ## 评估建议
 
 1. 按仓库中的工程依赖、配置和协议文件确认可构建范围。
