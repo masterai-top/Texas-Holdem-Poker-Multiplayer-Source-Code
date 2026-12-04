@@ -21,6 +21,12 @@
 |---|---|
 | ![多人即時牌桌](docs/assets/images/table-game.png) | ![九人德州撲克牌桌](docs/assets/images/table-nine.png) |
 
+## 联系：
+
+Telegram `@xuzongbin001` 
+
+Email `masterai918@gmail.com` 
+
 ## 技術架構
 
 - C++ 牌局狀態、座位、行動、計分與玩家資訊
